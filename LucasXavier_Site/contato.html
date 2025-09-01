@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - Lucas Xavier de Faria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header com navegação -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <h1>Lucas Xavier</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Início</a></li>
+                <li><a href="sobre.html" class="nav-link">Sobre mim</a></li>
+                <li><a href="formacao.html" class="nav-link">Formação</a></li>
+                <li><a href="portfolio.html" class="nav-link">Portfólio</a></li>
+                <li><a href="contato.html" class="nav-link active">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Conteúdo principal -->
+    <main class="main">
+        <div class="page-content">
+            <h2 class="page-title">Entre em Contato</h2>
+            
+            <div class="contact-info">
+                <h3>📞 Informações de Contato</h3>
+                <p><strong>Nome:</strong> Lucas Xavier de Faria</p>
+                <p><strong>Email:</strong> lucasdefaria44@gmail.com</p>
+                <p><strong>Telefone:</strong> (35) 99749-1199</p>
+                <p><strong>Localização:</strong> Pouso Alegre - MG</p>
+            </div>
+
+            <div class="content-section">
+                <h3>💬 Mensagem Pessoal</h3>
+                <p style="font-style: italic; font-size: 1.2rem; color: var(--ps-accent);">
+                    "Olá, eu sou o Lucas, seu consultor RM. Caso haja alguma coisa em que eu 
+                    possa ajudar, basta entrar em contato que estarei à disposição!"
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h3>📝 Formulário de Contato</h3>
+                <p style="margin-bottom: 2rem;">
+                    Utilize o formulário abaixo para entrar em contato comigo. Responderei 
+                    o mais breve possível!
+                </p>
+                
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="Digite seu email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="6" 
+                                  placeholder="Digite sua mensagem aqui..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+                        Enviar Mensagem
+                    </button>
+                </form>
+            </div>
+
+            <div class="content-section">
+                <h3>🚀 Como Posso Ajudar</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                    <div>
+                        <h4 style="color: var(--ps-accent); margin-bottom: 0.5rem;">💼 Consultoria RM</h4>
+                        <p>
+                            Implantação, configuração e treinamento no sistema RM TOTVS 
+                            para empresas e instituições educacionais.
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h4 style="color: var(--ps-accent); margin-bottom: 0.5rem;">🛠️ Suporte Técnico</h4>
+                        <p>
+                            Resolução de problemas, otimização de processos e suporte 
+                            continuado em sistemas TOTVS.
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h4 style="color: var(--ps-accent); margin-bottom: 0.5rem;">📚 Treinamentos</h4>
+                        <p>
+                            Capacitação de equipes e usuários finais para melhor 
+                            aproveitamento dos sistemas implantados.
+                        </p>
+                    </div>
+                    
+                    <div>
+                        <h4 style="color: var(--ps-accent); margin-bottom: 0.5rem;">🔍 Análise de Processos</h4>
+                        <p>
+                            Avaliação e otimização de processos empresariais através 
+                            da tecnologia.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h3>⏰ Horário de Atendimento</h3>
+                <p><strong>Segunda a Sexta:</strong> 08:00 às 18:00</p>
+                <p><strong>Sábado:</strong> 08:00 às 12:00</p>
+                <p><strong>Domingo:</strong> Apenas emergências</p>
+                <p style="margin-top: 1rem; font-style: italic;">
+                    Para urgências fora do horário comercial, entre em contato via WhatsApp 
+                    no número (35) 99749-1199.
+                </p>
+            </div>
+
+            <div class="content-section">
+                <h3>🤝 Vamos Trabalhar Juntos</h3>
+                <p>
+                    Estou sempre em busca de novos desafios e oportunidades para aplicar 
+                    minha experiência em sistemas TOTVS. Se você tem um projeto em mente 
+                    ou precisa de consultoria especializada, não hesite em entrar em contato.
+                </p>
+                <p>
+                    Acredito que a tecnologia deve ser uma ferramenta para simplificar 
+                    processos e potencializar resultados. Vamos conversar sobre como 
+                    posso ajudar sua empresa a alcançar seus objetivos!
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Lucas Xavier de Faria. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
